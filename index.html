@@ -205,31 +205,25 @@ h1{
 }
 .hero-photo-frame:hover img{transform:scale(1.03)}
 
-.hero-badge{
-  position:absolute;left:-22px;bottom:-22px;
-  background:rgba(248,244,236,.96);
-  backdrop-filter:blur(8px);
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:14px 18px;
-  display:flex;align-items:center;gap:14px;
-  box-shadow:0 18px 40px rgba(31,51,38,.14);
+.hero-caption{
+  position:absolute;left:16px;bottom:16px;z-index:2;
+  font-family:var(--sans);font-size:12.5px;letter-spacing:.14em;
+  color:#fff;background:rgba(23,38,28,.55);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  padding:8px 16px;border-radius:999px;
 }
-.hero-badge img{width:62px;height:62px;object-fit:contain;mix-blend-mode:multiply}
-.hero-badge-text b{display:block;font-size:15px;color:var(--forest);letter-spacing:.08em}
-.hero-badge-text span{font-family:var(--sans);font-size:12px;color:var(--ink-soft)}
-.seal-tag{
-  writing-mode:vertical-rl;
-  border:1.5px solid var(--seal);color:var(--seal);
-  font-size:11px;font-weight:600;letter-spacing:.2em;
-  padding:5px 3px;border-radius:3px;line-height:1.1;
+.hero-en{
+  margin-top:16px;
+  font-size:13.5px;
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:var(--ink-mute);
 }
 
 @media(max-width:920px){
   .hero{padding:102px 0 64px}
   .hero-grid{grid-template-columns:1fr;gap:36px}
-  .hero-badge{left:14px;bottom:14px;padding:10px 14px}
-  .hero-badge img{width:46px;height:46px}
+  .hero-caption{left:12px;bottom:12px}
 }
 
 /* ============ 数据带 ============ */
@@ -662,15 +656,9 @@ footer .sig{font-family:var(--serif);font-size:16px;color:var(--forest);letter-s
     <div class="hero-media rv d2">
       <div class="hero-photo-frame">
         <img src="assets/hero-hands.jpg" alt="红泉桃花谷新鲜采摘的金黄黄桃">
+        <span class="hero-caption">红泉桃花谷 · 果园实拍</span>
       </div>
-      <div class="hero-badge">
-        <img src="assets/logo.png" alt="红泉谷书法标志">
-        <div class="hero-badge-text">
-          <b>Red Spring Valley</b>
-          <span>自有果园采下，亲手装盒</span>
-        </div>
-        <span class="seal-tag">红泉制</span>
-      </div>
+      <div class="hero-en">Red Spring Valley · Since 2013</div>
     </div>
   </div>
 </header>
@@ -743,8 +731,8 @@ footer .sig{font-family:var(--serif);font-size:16px;color:var(--forest);letter-s
           <figcaption>12 枚单果防震内托 · 顺丰冷链少磕碰</figcaption>
         </figure>
         <figure>
-          <img src="assets/plum-basket.jpg" alt="竹篮盛满现摘金黄蜂糖李">
-          <figcaption>果园草地竹篮现采 · 挑熟透的金黄果</figcaption>
+          <img src="assets/peach-harvest.jpg" alt="果园现摘黄金蜜黄桃过秤实拍">
+          <figcaption>现摘现称 · 每一颗都记录规格</figcaption>
         </figure>
       </div>
     </div>
@@ -844,7 +832,7 @@ footer .sig{font-family:var(--serif);font-size:16px;color:var(--forest);letter-s
         <p class="lede rv d2">每年五月底，黄桃最先在山坡上熟透。我们种的是黄金蜜系列早熟桃，四十余亩，就在李园旁边的缓坡上。不抢早上市，等果肉金黄、桃香散开才采摘，当天分选装箱，顺丰冷链发出。</p>
       </div>
       <div class="peach-photo rv d2">
-        <img src="assets/peach-branch.jpg" alt="阳光下枝头饱满的红泉黄金蜜黄桃实拍">
+        <img src="assets/peach-hands.jpg" alt="双手捧起刚摘下的红泉黄金蜜黄桃实拍">
       </div>
     </div>
 
@@ -1066,8 +1054,8 @@ footer .sig{font-family:var(--serif);font-size:16px;color:var(--forest);letter-s
 <footer>
   <div class="wrap">
     <div class="sig">山谷不说话，果子替它开口。</div>
-    <div>四川红泉桃源农业科技有限公司 · 统一社会信用代码 915106230603334487 · 苗木经营许可持证<br>
-    © 2026 红泉桃花谷 Red Spring Valley · 四川德阳中江红泉村</div>
+    <div>四川红泉桃源农业科技有限公司<br>
+    © 2026 红泉桃花谷 · 四川德阳中江红泉村</div>
   </div>
 </footer>
 
